@@ -1,3 +1,4 @@
+# Function to add a new movie to the watchlist
 import json
 import os
 FILE_NAME = "movies.json"
